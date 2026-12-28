@@ -27,7 +27,7 @@ repositories {
 }
 
 dependencies {
-    implementation("de.peilicke.sascha:log4k:1.7.1")
+    implementation("de.peilicke.sascha:log4k:1.7.2")
 }
 ```
 
